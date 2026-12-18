@@ -6,6 +6,8 @@ Zákon upravuje postup slovenských orgánov pri cezhraničnom presune kontroly 
 
 Konsolidované znenie účinné od **1. 6. 2023**, zdroj [slov-lex.sk](https://static.slov-lex.sk/static/SK/ZZ/2013/161/20230601.html) ([PDF](https://static.slov-lex.sk/static/pdf/SK/ZZ/2013/161/ZZ_2013_161_20230601.pdf)). Ku dňu spracovania (18. 12. 2026) nie je na Slov-Lexe evidované žiadne budúce znenie zákona.
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 ## Obsah
 
 Pozri [INDEX.md](INDEX.md) — prehľad kapitol podľa systematiky zákona. Podrobný popis metódy a systematiky zákona je v [00-uvod.md](00-uvod.md).

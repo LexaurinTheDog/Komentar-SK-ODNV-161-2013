@@ -1,5 +1,7 @@
 # Komentár k zákonu č. 161/2013 Z. z. o odovzdávaní, uznávaní a výkone rozhodnutí o opatreniach dohľadu ako náhrade väzby v Európskej únii
 
+> **Upozornenie:** Podľa Slov-Lexu bol predpis zrušený zákonom č. 167/2026 Z. z.; komentované znenie je účinné do 31. 12. 2027. Po tomto dni komentár zachytáva už len predchádzajúci právny stav.
+
 > **Téma:** Zákon č. 161/2013 Z. z. umožňuje, aby osoba stíhaná v jednom členskom štáte Európskej únie nemusela byť vo väzbe len preto, že žije v inom členskom štáte: opatrenia dohľadu uložené namiesto väzby (napríklad povinnosť hlásiť sa, zákaz vstupu na určité miesta, zákaz kontaktu s určitými osobami) môže kontrolovať štát jej obvyklého pobytu.
 
 ## O tomto komentári
